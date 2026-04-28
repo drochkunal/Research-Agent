@@ -1,4 +1,4 @@
-🔬 ResearchMind – Multi-Agent AI Research System
+# 🔬 ResearchMind – Multi-Agent AI Research System
 📌 Project Overview
 
 ResearchMind is a multi-agent AI system designed to automate the process of research, content extraction, and report generation. The system uses multiple specialized AI agents that collaborate to transform raw web data into structured, high-quality research reports.
